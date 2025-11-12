@@ -1,0 +1,3 @@
+g++ thermo.cpp  lib.cpp -o thermos.exe  (compile all object files)
+
+./thermos.exe     (run executable file)
